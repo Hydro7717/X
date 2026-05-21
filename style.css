@@ -60,8 +60,19 @@ nav.nav li{
 /*Source*/
 .source{
     display: flex;
+    justify-content: space-between;
+    margin: 50px;
+}
+.source-item{
+    flex-direction: column;
+    align-items: center;
 }
 .yours{
-    color: blue;
-    font-size: 40px; 
+    color: rgb(146, 88, 2);
+    font-size: 50px;  
+}
+h1{
+    color: rgb(146, 88, 2);
+    font-size: 30px;
+    text-align:fixed;
 }
