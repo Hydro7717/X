@@ -3,12 +3,14 @@
 @import url(https://fonts.google.com/specimen/Abril+Fatface?query=abril&sidebar.open&selection.family=Abril+Fatface);
 *{
     font-family: "Montserrat", sans-serif;
+    font-size: medium;
 }
 body{
     margin:0 auto;
-    padding: 0;
+    background: url("XSX.jpeg") center/cover no-repeat fixed padding-box;
     width: 100%;
     min-height: 100vh;
+    padding: 0;
 }
 
 header.header img{
@@ -17,33 +19,40 @@ header.header img{
 header.header{
     display: flex;
     align-items: center;
-    background: url("extra-dark.jpg") center/cover no-repeat fixed;
     display: flex;
     width: 100%;
+    min-height: 100px;
+    overflow: clip;
 }
 
 /*  page de welcome*/
 .landing-page{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+    display: flexbox;
     text-align: center;
-    padding: auto;
-    margin-top: -28px;
-    background: url("extra-dark.jpg") center/cover no-repeat fixed;
+    align-items: center;
+    flex-direction: column;
     width: 10px 30px;
+    padding: auto;
+    overflow: clip;
+}
+.fixe{
+    background: url("extra-dark.jpg") center/cover no-repeat;
+    width: 100%;
+    padding: 0;
 }
 
 .big-title{
     color: red;
-    font-family: 'Abril Fatface', cursive;
+    font-size: medium;
+    font-family: 'Courier New', Courier, monospace;
+    justify-content: center;
     font-size: 80px;
-    font-weight: 1;
-    padding: auto;
+    font-weight: 100;
+
 }
 
 section.top-page{
-    display: grid;
+    display:grid;
 }
 /*  Menu de navigation*/
 nav.nav{
@@ -62,17 +71,26 @@ nav.nav li{
     display: flex;
     justify-content: space-between;
     margin: 50px;
+    align-items: center;
+    text-align: center;
+    padding-right: 110px;
 }
 .source-item{
+    display: flex;
     flex-direction: column;
     align-items: center;
+    padding-left: 100px;
 }
 .yours{
-    color: rgb(146, 88, 2);
-    font-size: 50px;  
+    color:wheat;
+    font-size: 50px; 
 }
-h1{
-    color: rgb(146, 88, 2);
+.mode-details{
+    color: wheat;
     font-size: 30px;
-    text-align:fixed;
+    text-align: center;
+    font-style: italic;
+    font-weight: 600;
+    width: 200px;
+    display: block;
 }
