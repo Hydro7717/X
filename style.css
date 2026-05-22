@@ -7,7 +7,7 @@
 }
 body{
     margin:0 auto;
-    background: url("XSX.jpeg") center/cover no-repeat fixed padding-box;
+    background: url("Aster.jpeg") center/cover no-repeat fixed padding-box;
     width: 100%;
     min-height: 100vh;
     padding: 0;
@@ -35,32 +35,32 @@ header.header{
     padding: auto;
     overflow: clip;
 }
-.fixe{
-    background: url("extra-dark.jpg") center/cover no-repeat;
-    width: 100%;
-    padding: 0;
-}
+
 
 .big-title{
     color: red;
     font-size: medium;
     font-family: 'Courier New', Courier, monospace;
-    justify-content: center;
+    text-align: center;
     font-size: 80px;
     font-weight: 100;
 
 }
 
 section.top-page{
-    display:grid;
+    display: grid;
+    background: url("extra-dark.jpg") center/cover no-repeat;
+    width: fit-content;
 }
+
+    
 /*  Menu de navigation*/
 nav.nav{
     display: flex;
     justify-content: space-between;
     list-style: none;
-    width: 400px;
-    margin-left: 650px;
+    width: 500px;
+    margin-left: 700px;
 }
 nav.nav li{
     color: royalblue;
