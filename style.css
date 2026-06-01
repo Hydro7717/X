@@ -10,7 +10,7 @@ body{
     background: url("Aster.jpeg") center/cover no-repeat fixed;
     width: 100%;
     min-height: 100vh;
-    padding: 0;
+    padding: none;
 }
 
 header.header img{
@@ -27,11 +27,10 @@ header.header{
 
 /*  page de welcome*/
 .landing-page{
-    display: flexbox;
+    display: flex;
     text-align: center;
     align-items: center;
     flex-direction: column;
-    width: 10px 30px;
     padding: auto;
     overflow: clip;
 }
@@ -41,15 +40,13 @@ header.header{
     color: red;
     font-size: medium;
     font-family: 'Montserrat', sans-serif;
-    text-align: center;
     font-size: 80px;
-    font-weight: 100000;
 }
 
 section.top-page{
-    display: grid;
     background: url("extra-dark.jpg") center/cover no-repeat;
     width: fit-content;
+    
 }
 
     
@@ -68,22 +65,21 @@ nav.nav li{
 /*Source*/
 .source{
     display: flex;
-    justify-content: space-between;
-    margin: 50px;
+    justify-content: flex-start;
+    width: 100%;
+    margin-left: -160px;
+    gap: 80px;
     align-items: center;
     text-align: center;
-    padding-left: 110px;
-    box-sizing: border-box;
-
+    
 }
+
 .source-item{
-    display: flex;
-    flex-direction: column;
     align-items: center;
     text-align: center;
     padding: auto;
     justify-content: space-between;
-    margin: 60px;
+    margin: 150px;
 }
 .yours{
     color:wheat;
@@ -108,6 +104,60 @@ nav.nav li{
         justify-content: space-between;
         margin-right: 56px;
     }
-    
+}
+
+/*Menu de connection*/
+.verification{
+    background: linear-gradient(135deg, #667eea 0%, #764ba2);
+    padding: 50px;
+    width: 50%;
+    border-radius: 15px;
+    align-items: center;
+    margin: 50px auto;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0, 3);
     
 }
+
+
+#titre-connexion{
+    font-size: 100px;
+    color: white;
+    margin-bottom: 100px;
+    text-shadow: 2px 2px 4px ;
+    
+}
+.range{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    
+}
+.soumis{
+    margin-top: 3%;
+    margin-left: 34px;
+
+}
+
+
+@media (max-width: 768px){
+    .verification{
+    width: fit-content;
+    margin: 20px;
+    margin: 10% 400px;
+    font-size: 30px;
+    font-weight: 500;
+    justify-content: center;
+}
+.range{
+    justify-content: space-between;
+    
+}
+
+#titre-connexion{
+    font-size: 100px;
+    color: white;
+}
+}
+display: grid;
+    
