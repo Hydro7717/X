@@ -95,7 +95,7 @@ nav.nav li{
     display: block;
 }
 
-@media (max-width: 768px) {
+@media (min-width: 768px) {
     nav.nav li{
         margin: 10px 0;
         font-size: 30px;
@@ -136,12 +136,11 @@ nav.nav li{
 .soumis{
     margin-top: 3%;
     margin-left: 34px;
-
 }
 
 
-@media (max-width: 768px){
-    .verification{
+@media (min-width: 768px){
+.verification{
     width: fit-content;
     margin: 20px;
     margin: 10% 400px;
@@ -153,11 +152,22 @@ nav.nav li{
     justify-content: space-between;
     
 }
-
+.verification form{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+}
+.verification input{
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+}
 #titre-connexion{
     font-size: 100px;
     color: white;
 }
 }
-display: grid;
+
     
