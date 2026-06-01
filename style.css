@@ -95,7 +95,7 @@ nav.nav li{
     display: block;
 }
 
-@media (min-width: 768px) {
+@media screen{
     nav.nav li{
         margin: 10px 0;
         font-size: 30px;
@@ -139,7 +139,7 @@ nav.nav li{
 }
 
 
-@media (min-width: 768px){
+@media screen {
 .verification{
     width: fit-content;
     margin: 20px;
