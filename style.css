@@ -1,173 +1,213 @@
 
-@import url(https://fonts.google.com/specimen/Montserrat?query=montserrat&sidebar.open&selection.family=Montserrat);
-@import url(https://fonts.google.com/specimen/Abril+Fatface?query=abril&sidebar.open&selection.family=Abril+Fatface);
-*{
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    font-size: medium;
-}
-body{
-    margin:0 auto;
-    background: url("Aster.jpeg") center/cover no-repeat fixed;
-    width: 100%;
-    min-height: 100vh;
-    padding: none;
+/* Réinitialisation propre globale */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
-header.header img{
-    width: 150px;
+body {
+    width: 100%;
+    font-family: 'Montserrat', sans-serif;
+    background: url("Aster.jpeg") center/cover no-repeat fixed;
+    color: white;
+    overflow-x: hidden; /* Empêche les barres de défilement horizontales bizarres */
 }
-header.header{
+
+/* En-tête noir s'étirant sur 100% de la largeur */
+.top-page {
+    background: url("extra-dark.jpg") center/cover no-repeat;
+    width: 100%;
+    padding: 20px;
+}
+
+.header {
     display: flex;
     align-items: center;
-    display: flex;
+    justify-content: space-between;
     width: 100%;
-    min-height: 100px;
-    overflow: clip;
+    max-width: 1200px;
+    margin: 0 auto; /* Centre la barre de navigation */
 }
 
-/*  page de welcome*/
-.landing-page{
+.header img {
+    width: 120px; /* Taille fixe propre pour le logo */
+}
+
+/* Menu de navigation propre */
+nav.nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav.nav a {
+    color: royalblue;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Zone de bienvenue */
+.landing-page {
     display: flex;
     text-align: center;
     align-items: center;
     flex-direction: column;
-    padding: auto;
-    overflow: clip;
+    padding: 60px 0;
 }
 
-
-.big-title{
+.big-title {
     color: red;
-    font-size: medium;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 80px;
+    font-size: clamp(32px, 8vw, 80px);
+    margin-bottom: 20px;
 }
 
-section.top-page{
-    background: url("extra-dark.jpg") center/cover no-repeat;
-    width: fit-content;
-    
-}
-
-    
-/*  Menu de navigation*/
-nav.nav{
-    display: flex;
-    justify-content: space-between;
-    list-style: none;
-    width: 500px;
-    margin-left: 700px;
-}
-nav.nav li{
+.scroll-link {
     color: royalblue;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-}
-/*Source*/
-.source{
-    display: flex;
-    justify-content: flex-start;
-    width: 100%;
-    margin-left: -160px;
-    gap: 80px;
-    align-items: center;
-    text-align: center;
-    
+    text-decoration: none;
 }
 
-.source-item{
+/* Zone des 3 icônes (Source) centrée au dézoom */
+.source {
+    display: flex;
+    justify-content: center; /* Centre le bloc entier horizontalement */
+    flex-wrap: wrap;       /* Aligne sous forme de lignes si l'écran rétrécit */
+    gap: 40px;
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.source-item {
+    display: flex;
+    flex-direction: column;
     align-items: center;
     text-align: center;
-    padding: auto;
-    justify-content: space-between;
-    margin: 150px;
+    flex: 1;
+    min-width: 200px; /* Empêche les éléments de s'écraser */
 }
-.yours{
-    color:wheat;
-    font-size: 50px; 
+
+.yours {
+    color: wheat;    
+    font-size: 80px; 
+    margin-bottom: 15px;
 }
-.mode-details{
+
+.mode-details {
     color: wheat;
-    font-size: 30px;
-    text-align: center;
+    font-size: 22px;
     font-style: italic;
     font-weight: 600;
-    width: 200px;
-    display: block;
 }
 
-@media screen{
-    nav.nav li{
-        margin: 10px 0;
-        font-size: 30px;
-        font-weight: 500;
-        gap: 26%;
-        justify-content: space-between;
-        margin-right: 56px;
-    }
+/* Formulaire de connexion responsive */
+.verification {
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(145deg, #667eea 0%, #764ba2);
+    width: 90%;
+    max-width: 500px;
+    margin: 40px auto; /* SUPPRESSION de margin-left: 285px qui décentrait tout */
+    padding: 30px;
+    border-radius: 30px; /* 150px déformait trop le conteneur */
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
 }
 
-/*Menu de connection*/
-.verification{
-    background: linear-gradient(135deg, #667eea 0%, #764ba2);
-    padding: 50px;
-    width: 50%;
-    border-radius: 15px;
-    align-items: center;
-    margin: 50px auto;
-    text-align: center;
-    box-shadow: 0 10px 40px rgba(0, 0, 0, 0, 3);
-    
-}
-
-
-#titre-connexion{
-    font-size: 100px;
+#titre-connexion {
+    font-size: clamp(28px, 6vw, 40px);
     color: white;
-    margin-bottom: 100px;
-    text-shadow: 2px 2px 4px ;
-    
-}
-.range{
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    
-}
-.soumis{
-    margin-top: 3%;
-    margin-left: 34px;
+    margin-bottom: 30px;
 }
 
-
-@media screen {
-.verification{
-    width: fit-content;
-    margin: 20px;
-    margin: 10% 400px;
-    font-size: 30px;
-    font-weight: 500;
-    justify-content: center;
-}
-.range{
-    justify-content: space-between;
-    
-}
-.verification form{
+.range {
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    gap: 20px;
+    gap: 15px;
+    width: 100%;
 }
-.verification input{
+
+.verification input {
+    background-color: black;
+    color: white;
     padding: 15px;
     border: none;
     border-radius: 10px;
-    font-size: 16px;
+    width: 100%;
 }
-#titre-connexion{
-    font-size: 100px;
+
+.soumis {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+    width: 100%;
+}
+
+.soumis button {
+    flex: 1;
+    padding: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+}
+
+/* Zone d'organisation/Disclaimer centré */
+.org {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding: 20px;
+}
+
+.rec {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    max-width: 800px;
     color: white;
 }
+
+.rec i {
+    font-size: 40px;
 }
+
+.end {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Pied de page corrigé (Plus de width fixe en px !) */
+.footer {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2);
+    padding: 20px;
+    width: 90%;
+    max-width: 1200px; /* S'adapte proprement et reste centré */
+    border-radius: 15px;
+    margin: 50px auto;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Gestion du Mobile (Media Queries) */
+@media screen and (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .source {
+        flex-direction: column;
+    }
+    .soumis {
+        flex-direction: column;
+    }
+    .rec {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+ 
+
 
     

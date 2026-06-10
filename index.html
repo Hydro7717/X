@@ -4,53 +4,48 @@
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <title>Xsence</title>
-        <meta name="description" content="">
-        <meta name="viewport" content="width=device-width, initial-scale=7.0">
-        <link rel="stylesheet" href="style.css" class="css">
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Montserrat&display=swap">
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://googleapis.com">
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@flaticon/flaticon-uicons@3.3.1/css/all/all.min.css">
-        <script src="https://cloudfare.com/script.js"></script>
     </head>
     <body>
-        <section class="top-page">
-            <header class="header">
+        <section class="top-page agent">
+            <header class="header agent">
                 <img src="XD.png" alt="Logo du site">
                 <nav class="nav">
-                    <a href="">
-                        <li>Accueil</li>
-                    </a>
-                    <a href="">
-                        <li>Contacts</li>
-                    </a>
-                    <a href="">
-                        <li>Plus d'informations</li>
-                    </a>
-                    
+                    <!-- Ajout de ul pour corriger la structure du menu -->
+                    <ul>
+                        <li><a href="">Accueil</a></li>
+                        <li><a href="">Contacts</a></li>
+                        <li><a href="">Plus d'informations</a></li>
+                    </ul>
                 </nav>
             </header>
             <div class="landing-page">
               <h1 class="big-title">Centre d'Xsence</h1>
-              <a href="">Scroll <i class="fas-fa-angle-down"></i></a>            
+              <a href="#" class="scroll-link">Scroll <i class="fi fi-rr-angle-small-down"></i></a>            
             </div>
         </section>
-        <section class="source">
+
+        <!-- Le contenu principal de la page -->
+        <main class="source">
             <div class="source-item">
                 <i class="fi fi-ss-interrogation yours"></i>
                 <p class="mode-details">Qui sommes-nous?</p>
             </div>
-            
             <div class="source-item">
-                <i class="fi fi-br-arrows-to-eye  yours"></i>
+                <i class="fi fi-br-arrows-to-eye yours"></i>
                 <p class="mode-details">Notre objectif</p>           
             </div>
             <div class="source-item">
                 <i class="fi fi-sr-benefit-hand yours"></i>
                 <p class="mode-details">Notre engagement</p>
             </div> 
-        </section>
+        </main>
+        
         <section class="verification">
-            <form>
+            <form class="zert">
                 <div class="title">
                     <h1 id="titre-connexion">Connexion</h1>
                 </div>
@@ -62,15 +57,20 @@
                     <button type="submit">Se connecter</button>
                     <button type="submit">S'inscrire</button>
                 </div>
-                
             </form>
-            </div>
-            
         </section>
-        <p class="">Disclaimer: 
-            Nous ne sommes pas en mesure d'ameliorer le contenu. Nous feront plusieurs mise à jour regulièrement. Pour plus de visibilité veuillez agrandir l'écran.
-        </p>
-        e
-        <script src="" async defer></script>
+        
+        <section class="org">
+            <div class="rec">
+                <i class="fi fi-br-skull-crossbones"></i>
+                <p class="end">
+                    Disclaimer: Nous ne sommes pas en mesure d'améliorer le contenu. Nous ferons plusieurs mises à jour régulièrement. Pour plus de visibilité, veuillez agrandir l'écran.
+                </p>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>Copyright © 2025 Xsence. Tous droits réservés.</p>
+        </footer>
     </body>
 </html>
